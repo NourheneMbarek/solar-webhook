@@ -1,0 +1,13 @@
+{
+  "name": "checkfox-skillcheck",
+  "version": "1.0.0",
+  "description": "CHECKFOX Skillcheck - Lead Routing & Transformation Service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^5.2.1"
+  }
+}
